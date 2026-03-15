@@ -1,0 +1,130 @@
+{% comment %} <!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href={% static 'css/style.css' %}>
+</head>
+<body>
+    <h1>Home</h1>
+    <p>Check out my website page.</p>
+</body>
+</html> {% endcomment %}
+
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Dashboard</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <main class="main-content">
+        <div class="header">
+            <div class="greeting">
+                <h1>Hello, Vero!</h1>
+                <p>Ready to learn something new today?</p>
+            </div>
+            <div class="user-info">
+                <div class="streak">
+                    <div class="streak-icon">🔥</div>
+                    <div class="streak-number">15</div>
+                    <div class="streak-label">Day Streak</div>
+                </div>
+                <hr style="width: 80%; margin: 15px 0; border: 0; border-top: 1px solid #ddd;">
+                <div class="points">
+                    <div class="points-icon">⭐</div>
+                    <div class="points-number">1,250</div>
+                    <div class="points-label">Points</div>
+                </div>
+                <div class="avatar">
+                    <img src="https://via.placeholder.com/50" alt="User Avatar">
+                </div>
+            </div>
+        </div>
+
+        <!-- Dashboard Grid -->
+        <div class="dashboard-grid">
+            <!-- Recommended For You -->
+            <div class="card recommended-card">
+                <h3 class="card-title">Recommended For You</h3>
+                <div class="recommendation-image">
+                    <img src="https://via.placeholder.com/300x150" alt="Astronomy Image">
+                </div>
+                <div class="recommendation-content">
+                    <div class="recommendation-info">
+                        <div class="recommendation-tag">Based on your interest in Physics</div>
+                        <div class="recommendation-title">Introduction to Astronomy</div>
+                    </div>
+                    <div class="enroll-button">Enroll Now</div>
+                </div>
+            </div>
+
+            <!-- Upcoming Deadlines -->
+            <div class="card">
+                <h3 class="card-title">Upcoming Deadlines</h3>
+                <div class="deadline-card">
+                    <div class="deadline-icon blue">🧪</div>
+                    <div class="deadline-content">
+                        <div class="deadline-title">Lab Report</div>
+                        <div class="deadline-subtitle">Chemistry 101</div>
+                        <div class="deadline-due">Due in 7 days</div>
+                    </div>
+                </div>
+                <div class="deadline-card">
+                    <div class="deadline-icon blue">📜</div>
+                    <div class="deadline-content">
+                        <div class="deadline-title">Essay: The Roman...</div>
+                        <div class="deadline-subtitle">World History</div>
+                        <div class="deadline-due">Due in 5 days</div>
+                    </div>
+                </div>
+                <div class="deadline-card">
+                    <div class="deadline-icon red">📝</div>
+                    <div class="deadline-content">
+                        <div class="deadline-title">Chapter 5 Quiz</div>
+                        <div class="deadline-subtitle">Algebra II</div>
+                        <div class="deadline-due">Due in 2 days</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Continue Learning -->
+            <div class="card">
+                <h3 class="card-title">Continue Learning</h3>
+                <div class="progress-card">
+                    <div class="progress-info">
+                        <div class="progress-title">Algebra II</div>
+                        <div class="progress-percentage">75% Complete</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                    <div class="progress-image">
+                        <img src="https://via.placeholder.com/100" alt="Algebra II">
+                    </div>
+                </div>
+                <div class="progress-card" style="margin-top: 20px;">
+                    <div class="progress-info">
+                        <div class="progress-title">World History</div>
+                        <div class="progress-percentage">40% Complete</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 40%;"></div>
+                        </div>
+                    </div>
+                    <div class="progress-image">
+                        <img src="https://via.placeholder.com/100" alt="World History">
+                    </div>
+
+                    
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

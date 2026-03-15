@@ -1,0 +1,171 @@
+{% comment %} <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashbored_list</title>
+</head>
+<body>
+    <h1>Dashbored_list</h1>
+</body>
+</html> {% endcomment %}
+
+
+
+
+
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link rel="stylesheet" href="{% static 'css/courses.css' %}">
+</head>
+<body>
+    <!-- Sidebar -->
+    {% comment %} <aside class="sidebar">
+        <a href="#" class="sidebar-item active">
+            <i><a href= "/" class="nav-items">🏠</a></i>
+            <span><a href="/" class="nav-item">Home</a></span>
+        </a>
+        <a href="#" class="sidebar-item">
+            <i>📚</i>
+            <span>Courses</span>
+        </a>
+        <a href="#" class="sidebar-item">
+            <i><a href= "{% url 'smartlearner:schedule' %}" class="nav-items">📅</a></i>
+            <span><a href= "{% url 'smartlearner:schedule' %}" class="nav-item">Schedule</a></span>
+        </a>
+        <a href="#" class="sidebar-item">
+            <i><a href= "{% url 'smartlearner:profile' %}" class="nav-item">👤</a></i>
+            <span><a href= "{% url 'smartlearner:profile' %}" class="nav-item">Profile</a></span>
+        </a>
+    </aside> {% endcomment %}
+    <!-- Main Content Area -->
+    <div class="main-content">
+        <!-- Course Cards -->
+        <div class="course-cards">
+            <!-- Course 1 -->
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf322?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Digital Drawing Basics" class="course-image">
+                <div class="course-info">
+                    <div>
+                        <div class="course-title">Digital Drawing Basics</div>
+                        <div class="course-instructor">by Mr. Lee</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Course 2 -->
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Physics 101" class="course-image">
+                <div class="course-info">
+                    <div>
+                        <div class="course-title">Physics 101</div>
+                        <div class="course-instructor">by Ms. Rodriguez</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Course 3 -->
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1507302693589-454974a40926?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Introduction to Astronomy" class="course-image">
+                <div class="course-info">
+                    <div>
+                        <div class="course-title">Introduction to Astronomy</div>
+                        <div class="course-instructor">by Prof. Hayes</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Course 4 -->
+            <div class="course-card">
+                <media class="course-cards">
+                <img src="https://images.unsplash.com/photo-1581092680447-aa0752512c22?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chemistry 101" class="course-image">
+                <div class="course-info">
+                    <div>
+                        <div class="course-title">Chemistry 101</div>
+                        <div class="course-instructor">by Dr. Chen</div>
+                    </div>
+                </div>
+                </media>
+            </div>
+            
+            <!-- Course 5 -->
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1519003729871-644942111257?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="World History" class="course-image">
+                <div class="course-info">
+                    <div>
+                        <div class="course-title">World History</div>
+                        <div class="course-instructor">by Ms. Davis</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Course 6 -->
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Algebra II" class="course-image">
+                <div class="course-info">
+                    <div>
+                        <div class="course-title">Algebra II</div>
+                        <div class="course-instructor">by Mr. Peterson</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trending Courses Sidebar -->
+    <div class="trending-section">
+        <div class="section-title">Trending Courses</div>
+        
+        <div class="search-box">
+            <i class="search-icon"></i>
+            <input type="text" placeholder="Search for courses...">
+        </div>
+        
+        <div class="filter-buttons">
+            <div class="filter-button">
+                <i class="subject-icon"></i>
+                Subject
+            </div>
+            <div class="filter-button">
+                <i class="difficulty-icon"></i>
+                All Difficulty
+            </div>
+            <div class="filter-button">
+                <i class="type-icon"></i>
+                Course Type
+            </div>
+        </div>
+        
+        <!-- Trending Course Preview -->
+        <div class="course-card" style="width: 100%; height: auto;">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Physics 101" class="course-image">
+            <div class="course-info">
+                <div>
+                    <div class="course-title">Physics 101</div>
+                    <div class="course-instructor">by Ms. Rodriguez</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="course-card" style="width: 100%; height: auto;">
+            <img src="https://images.unsplash.com/photo-1581092680447-aa0752512c22?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chemistry 101" class="course-image">
+            <div class="course-info">
+                <div>
+                    <div class="course-title">Chemistry 101</div>
+                    <div class="course-instructor">by Dr. Chen</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="profile-avatar">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="User Profile">
+        </div>
+    </div>
+</body>
+</html>
